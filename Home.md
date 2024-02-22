@@ -1,1 +1,1 @@
-Welcome to the NYC-Agency-Logos wiki!
+The Agency Logo’s was created by following the New York City Council’s guide to ‘NYC Brand guidelines’,
